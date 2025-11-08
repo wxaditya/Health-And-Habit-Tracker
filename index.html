@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZapTrack</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div class="app-name-header">ZapTrack</div>
+    <div class="user-greeting" id="userGreeting">Hello, <span class="username">Guest</span></div>
+  </header>
+  <nav class="nav-bar">
+    <ul>
+        <li><a href="index.html" style="font-size: 20px;">HOME</a></li>
+        <li><a href="goals.html">Goals</a></li>
+        <li><a href="food.html">Food</a></li>
+        <li><a href="exercisepage.html">Exersice</a></li>
+        <li><a href="settings.html">Settings</a></li>
+    </ul>
+  </nav>
+
+  <div class="status-bar">
+    <div class="status-left">Today</div>
+    <div class="status-right">30 August 2025</div>
+  </div>
+
+  <div class="main-content">
+    <div class="content-grid">
+        <div class="content-box">
+            <div class="calories-section">
+                <h2 style="color: orange;">Calories</h2>
+                <div class="calories-content">
+                    <div class="progress-ring">
+                        <svg class="ring-svg" width="120" height="120">
+                            <circle class="ring-bg" cx="60" cy="60" r="50" />
+                            <circle class="ring-progress" cx="60" cy="60" r="50" style="stroke:orange ;" />
+                        </svg>
+                        <div class="ring-center" style="color:orange;">2000 cal</div>
+                    </div>
+                    <div class="calories-info">
+                        <div class="calories-breakdown">
+                            <div class="cal-item">
+                                <img src="goal-icon.png" alt="Goal" />
+                                <span id="goalCaloriesDisplay">Goal: --</span>
+                            </div>
+                            <div class="cal-item">
+                                <img src="food-icon.png" alt="Food" />
+                                <span>Food: 1200</span>
+                            </div>
+                            <div class="cal-item">
+                                <img src="exercise-icon.png" alt="Exercise" />
+                                <span>Exercise: 300</span>
+                            </div>
+                        </div>
+                        <p>Remaining calories = Goal - Food + Exercise</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-box">
+            <div class="water-section">
+  <h2 style="color: cornflowerblue;">Water Intake</h2>
+  <div class="water-content">
+    <div class="progress-ring">
+      <svg class="ring-svg" width="120" height="120">
+        <circle class="ring-bg" cx="60" cy="60" r="50" />
+        <circle class="ring-progress" cx="60" cy="60" r="50"  style="stroke:cornflowerblue"/>
+      </svg>
+      <div class="ring-center"  style="color: cornflowerblue;">3 Ltr</div>
+    </div>
+    <div class="water-info">
+      <div class="water-breakdown">
+        <div class="water-item">
+          <img src="goal-water-icon.png" alt="Goal" />
+          <span id="goalWaterDisplay">Goal: --</span>
+        </div>
+        <div class="water-item">
+          <img src="intake-water-icon.png" alt="Intake" />
+          <span>Today: 2 Ltr</span>
+        </div>
+      </div>
+      <p>Remaining = Goal - Intake</p>
+    </div>
+  </div>
+</div>
+</div>
+        <div class="content-box">
+            <div class="study-section">
+  <h2 style="color:forestgreen;">Study Hours</h2>
+  <div class="study-content">
+    <div class="progress-ring">
+      <svg class="ring-svg" width="120" height="120">
+        <circle class="ring-bg" cx="60" cy="60" r="50" />
+        <circle class="ring-progress" cx="60" cy="60" r="50" style="stroke:forestgreen;"/>
+      </svg>
+      <div class="ring-center" style="color:forestgreen;">5 hrs</div>
+    </div>
+    <div class="study-info">
+      
+      <div class="study-breakdown">
+        <div class="study-item">
+          <img src="goal-study-icon.png" alt="Goal" />
+          <span id="goalStudyDisplay">Goal: --</span>
+        </div>
+        <div class="study-item">
+          <img src="studied-icon.png" alt="Studied" />
+          <span>Studied: 3 hrs</span>
+        </div>
+      </div>
+      <p>Remaining = Goal - Studied</p>
+    </div>
+  </div>
+</div>
+
+        </div>
+        <div class="content-box">
+          <a href="exercise.html" class="section-link" style="text-decoration: none;">
+            <div class="exercise-section">
+  <h2 style="color:darkmagenta">Exercise</h2>
+  <div class="exercise-content">
+    <div class="progress-ring">
+      <svg class="ring-svg" width="120" height="120">
+        <circle class="ring-bg" cx="60" cy="60" r="50" />
+        <circle class="ring-progress" cx="60" cy="60" r="50" style="stroke:darkmagenta" />
+      </svg>
+      <div class="ring-center" style="color:darkmagenta">500 cal</div>
+    </div>
+    <div class="exercise-info">
+      <div class="exercise-breakdown">
+        <div class="exercise-item">
+          <img src="goal-exercise-icon.png" alt="Goal" />
+          <span id="goalExerciseDisplay">Goal: --</span>
+        </div>
+        <div class="exercise-item">
+          <img src="burned-icon.png" alt="Burned" />
+          <span>Burned: 350 cal</span>
+        </div>
+      </div>
+      <p>Remaining = Goal - Burned</p>
+    </div>
+  </div>
+</div>
+</a>
+
+        </div>
+    </div>
+  </div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

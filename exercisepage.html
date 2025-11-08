@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZapTrack – Exercise Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="page-header">
+    <div class="app-name-header">ZapTrack</div>
+    <div class="user-greeting" id="userGreeting">Hello, <span class="username">Guest</span></div>
+  </header>
+
+  <nav class="nav-bar">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="goals.html">Goals</a></li>
+      <li><a href="food.html">Food</a></li>
+      <li><a href="exercisepage.html" style="font-size: 20px;">EXERCISE</a></li>
+      <li><a href="settings.html" >Settings</a></li>
+    </ul>
+  </nav>
+
+    <div id="exerciseOverlay" class="exercise-overlay hidden">
+  <div class="exercise-input-row">
+    <select id="exerciseSelect" class="exercise-input"></select>
+    <input type="text" placeholder="Exercise name" class="exercise-input" />
+    <input type="number" placeholder="Weight" class="exercise-input" />
+    <input type="number" placeholder="Rep" class="exercise-input" />
+    <input type="number" placeholder="Sets" class="exercise-input" />
+    <button class="add-exercise-button">Add</button>
+    <button class="delete-exercise-button">✖</button>
+  </div>
+</div>
+
+
+    <div class="exercise-page-section">
+
+      <div class="exercise-header">
+        <h3>Shoulder</h3>
+        <button class="add-icon">+</button>
+      </div>
+      <div class="exercise-log"></div>
+    </div>
+
+    <div class="exercise-page-section">
+
+      <div class="exercise-header">
+        <h3>Back</h3>
+        <button class="add-icon">+</button>
+      </div>
+      <div class="exercise-log"></div>
+    </div>
+
+    <div class="exercise-page-section">
+
+      <div class="exercise-header">
+        <h3>Chest</h3>
+        <button class="add-icon">+</button>
+      </div>
+      <div class="exercise-log"></div>
+    </div>
+
+    <div class="exercise-page-section">
+
+      <div class="exercise-header">
+        <h3>Arms</h3>
+        <button class="add-icon">+</button>
+      </div>
+      <div class="exercise-log"></div>
+    </div>
+
+    <div class="exercise-page-section">
+
+      <div class="exercise-header">
+        <h3>Legs</h3>
+        <button class="add-icon">+</button>
+      </div>
+      <div class="exercise-log"></div>
+    </div>
+
+    <div class="exercise-page-section">
+
+      <div class="exercise-header">
+        <h3>Abs</h3>
+        <button class="add-icon">+</button>
+      </div>
+      <div class="exercise-log"></div>
+    </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
